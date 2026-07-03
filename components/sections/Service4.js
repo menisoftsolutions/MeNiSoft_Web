@@ -4,7 +4,7 @@ import Link from 'next/link'
 export default function Service4() {
     return (
         <>
-            <section className="service-section-3 section-padding" id="service">
+            <section className="service-section-3 section-padding-1" id="service">
                 <div className="line-shape-2">
                     <img src="/assets/img/service/line-shape-2.png" alt="shape-img" />
                 </div>
@@ -21,14 +21,14 @@ export default function Service4() {
                                 </div> */}
                                 <div className="content">
                                     <h4>
-                                        <Link href="/service-details">
+                                        <Link href="">
                                             Website Development
                                         </Link>
                                     </h4>
                                     <p>
                                         Professional, responsive, and SEO-friendly websites tailored for businesses.
                                     </p>
-                                    {/* <Link href="/service-details" className="theme-btn-2">
+                                    {/* <Link href="" className="theme-btn-2">
                                         read More
                                         <i className="fa-solid fa-arrow-right-long" />
                                     </Link> */}
@@ -42,14 +42,14 @@ export default function Service4() {
                                 </div> */}
                                 <div className="content">
                                     <h4>
-                                        <Link href="/service-details">
+                                        <Link href="">
                                             Mobile App Development
                                         </Link>
                                     </h4>
                                     <p>
                                         Custom Android and iOS applications built for performance and scalability.
                                     </p>
-                                    {/* <Link href="/service-details" className="theme-btn-2">
+                                    {/* <Link href="" className="theme-btn-2">
                                         read More
                                         <i className="fa-solid fa-arrow-right-long" />
                                     </Link> */}
@@ -63,14 +63,14 @@ export default function Service4() {
                                 </div> */}
                                 <div className="content">
                                     <h4>
-                                        <Link href="/service-details">
+                                        <Link href="">
                                             SaaS Platform Development
                                         </Link>
                                     </h4>
                                     <p>
                                         Cloud-based software products designed to automate and grow your business.
                                     </p>
-                                    {/* <Link href="/service-details" className="theme-btn-2">
+                                    {/* <Link href="" className="theme-btn-2">
                                         read More
                                         <i className="fa-solid fa-arrow-right-long" />
                                     </Link> */}
@@ -84,14 +84,14 @@ export default function Service4() {
                                 </div> */}
                                 <div className="content">
                                     <h4>
-                                        <Link href="/service-details">
+                                        <Link href="">
                                             Custom Software Solutions
                                         </Link>
                                     </h4>
                                     <p>
                                         Tailor-made software applications that solve real-world business challenges.
                                     </p>
-                                    {/* <Link href="/service-details" className="theme-btn-2">
+                                    {/* <Link href="" className="theme-btn-2">
                                         read More
                                         <i className="fa-solid fa-arrow-right-long" />
                                     </Link> */}

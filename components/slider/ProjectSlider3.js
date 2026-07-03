@@ -50,9 +50,9 @@ export default function ProjectSlider3() {
                                 <div className="project-content">
                                     <p>Coming Soon</p>
                                     <h4>
-                                        <Link href="/project-details">School Bus Tracking</Link>
+                                        <Link href="">School Bus Tracking</Link>
                                     </h4>
-                                    <Link href="/project-details" className="arrow-icon-2">
+                                    <Link href="" className="arrow-icon-2">
                                         <i className="fa-solid fa-arrow-right" />
                                     </Link>
                                 </div>
@@ -62,13 +62,13 @@ export default function ProjectSlider3() {
                     <SwiperSlide>
                         <div className="project-items style-2">
                             <div className="project-image">
-                                <img src="/assets/img/project/08.jpg" alt="project-img" />
+                                <img src="/assets/img/project/menigallery.png" alt="project-img" />
                                 <div className="project-content">
                                     <p>Technology</p>
                                     <h4>
-                                        <Link href="/project-details">Menigallery (Complete Studio app)</Link>
+                                        <Link target="_blank" href="https://menigallery.com/">Menigallery (Complete Studio app)</Link>
                                     </h4>
-                                    <Link href="/project-details" className="arrow-icon-2">
+                                    <Link target="_blank" href="https://menigallery.com/" className="arrow-icon-2">
                                         <i className="fa-solid fa-arrow-right" />
                                     </Link>
                                 </div>

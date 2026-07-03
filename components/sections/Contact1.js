@@ -19,9 +19,6 @@ export default function Contact1() {
                                     <div className="small-cricle-shape">
                                         <img src="/assets/img/choose/circle.png" alt="shape-img" />
                                     </div>
-                                    <div className="frame-shape">
-                                        <img src="/assets/img/frame.png" alt="img" />
-                                    </div>
                                 </div>
                             </div>
                             <div className="col-lg-6">
@@ -35,7 +32,7 @@ export default function Contact1() {
                                             <div className="col-lg-6 wow fadeInUp" data-wow-delay=".3s">
                                                 <div className="form-clt">
                                                     <span>Your name*</span>
-                                                    <input type="text" name="name" id="name" placeholder="Robot fox" />
+                                                    <input type="text" name="name" id="name" placeholder="Enter your name" />
                                                 </div>
                                             </div>
                                             <div className="col-lg-6 wow fadeInUp" data-wow-delay=".5s">

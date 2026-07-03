@@ -25,7 +25,7 @@ export default function MobileMenu() {
                             <li>
                                 <Link href="/">Home</Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link href="/about">About</Link>
                             </li>
                             <li className="has-dropdown active menu-thumb">
@@ -33,12 +33,20 @@ export default function MobileMenu() {
                                     Products
                                     <i className="fas fa-angle-down" />
                                 </Link>
-                                <ul className="submenu" style={{ display: `${activeItem === 2 ? "block" : "none"}` }}>
+
+                                <ul
+                                    className="submenu"
+                                    style={{ display: activeItem === 1 ? "block" : "none" }}
+                                >
                                     <li><Link href="#">Product 1</Link></li>
                                     <li><Link href="#">Product 2</Link></li>
                                     <li><Link href="#">Product 3</Link></li>
                                 </ul>
-                                <a className={`mean-expand ${activeItem === 2 ? "mean-clicked" : ""}`} onClick={() => handleActiveItem(2)}>
+
+                                <a
+                                    className={`mean-expand ${activeItem === 1 ? "mean-clicked" : ""}`}
+                                    onClick={() => handleActiveItem(activeItem === 1 ? 0 : 1)}
+                                >
                                     <i className="far fa-plus" />
                                 </a>
                             </li>
@@ -47,18 +55,26 @@ export default function MobileMenu() {
                                     Services
                                     <i className="fas fa-angle-down" />
                                 </Link>
-                                <ul className="submenu" style={{ display: `${activeItem === 2 ? "block" : "none"}` }}>
+
+                                <ul
+                                    className="submenu"
+                                    style={{ display: activeItem === 2 ? "block" : "none" }}
+                                >
                                     <li><Link href="#">Service 1</Link></li>
                                     <li><Link href="#">Service 2</Link></li>
                                     <li><Link href="#">Service 3</Link></li>
                                 </ul>
-                                <a className={`mean-expand ${activeItem === 2 ? "mean-clicked" : ""}`} onClick={() => handleActiveItem(2)}>
+
+                                <a
+                                    className={`mean-expand ${activeItem === 2 ? "mean-clicked" : ""}`}
+                                    onClick={() => handleActiveItem(activeItem === 2 ? 0 : 2)}
+                                >
                                     <i className="far fa-plus" />
                                 </a>
                             </li>
                             <li className="mean-last">
                                 <Link href="/contact">Contact</Link>
-                            </li>
+                            </li> */}
                         </ul>
                     </nav></div></div>
 

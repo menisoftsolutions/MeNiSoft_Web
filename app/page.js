@@ -11,6 +11,8 @@ import News1 from "@/components/sections/News1"
 import Pricing1 from "@/components/sections/Pricing1"
 import Project3 from "@/components/sections/Project3"
 import Service4 from "@/components/sections/Service4"
+import ChooseUs1 from "@/components/sections/ChooseUs1"
+import Contact1 from "@/components/sections/Contact1"
 import Team1 from "@/components/sections/Team1"
 import Testimonial1 from "@/components/sections/Testimonial1"
 export default function Home() {
@@ -25,6 +27,9 @@ export default function Home() {
                 {/*<Brand1 /> */}
                 <Project3 />
                 <Service4 />
+                <ChooseUs1 />
+                <Contact1 />
+                
                  {/* <Achievement1 /> */}
                 
                 {/*<Marque2 />

@@ -1975,7 +1975,7 @@ span {
 }
 @media (max-width: 1600px) {
   .choose-us-section .choose-shape {
-    left: -180px;
+    left: -300px;
   }
 }
 @media (max-width: 1399px) {
@@ -2006,8 +2006,8 @@ span {
 }
 .choose-us-section .circle-shape {
   position: absolute;
-  top: 32%;
-  left: 34%;
+  top: 30%;
+  left: 30%;
   animation: cir36 10s linear infinite;
 }
 .choose-us-section .line-shape {
@@ -2122,7 +2122,7 @@ span {
     width: 0;
   }
   100% {
-    width: 75%;
+    width: 98%;
   }
 }
 @keyframes load2 {
@@ -2130,7 +2130,7 @@ span {
     width: 0;
   }
   100% {
-    width: 95%;
+    width: 90%;
   }
 }
 
@@ -4029,7 +4029,11 @@ span {
 }
 @media (max-width: 575px) {
   .hero-1 {
-    padding-top: 80px;
+    padding-top: 40px;
+  }
+  .choose-us-section .circle-shape {
+    top: 20%;
+    left: 75%;
   }
 }
 .hero-1 .text-transparent {
@@ -6388,6 +6392,9 @@ input.main-search-input::placeholder {
 .section-padding {
   padding: 120px 0;
 }
+.section-padding-1 {
+  padding: 60px 0 0;
+}
 @media (max-width: 1199px) {
   .section-padding {
     padding: 100px 0;
@@ -7423,7 +7430,7 @@ input.main-search-input::placeholder {
     width: 0;
   }
   100% {
-    width: 85%;
+    width: 98%;
   }
 }
 @keyframes load2 {
@@ -7431,7 +7438,7 @@ input.main-search-input::placeholder {
     width: 0;
   }
   100% {
-    width: 95%;
+    width: 90%;
   }
 }
 .team-details-wrapper .team-details-content .social-icon {
